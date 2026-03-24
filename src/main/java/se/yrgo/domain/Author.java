@@ -1,13 +1,14 @@
 package se.yrgo.domain;
 
 import jakarta.persistence.*;
+
 import java.util.*;
 
 
 @Entity
 public class Author {
     @Id
-    @GeneratedValue(strategy=GenerationType.AUTO)  //This line is optional
+    @GeneratedValue(strategy = GenerationType.AUTO)  //This line is optional
     private int id;
     private String name;
     private String nationality;
@@ -17,12 +18,12 @@ public class Author {
     @JoinColumn(name = "AUTHOR_FK")
     private List<Book> books = new ArrayList<>();
 
-    public Author(String name, String nationality)  {
+    public Author(String name, String nationality) {
         this.name = name;
         this.nationality = nationality;
     }
 
-    public Author(String name)  {
+    public Author(String name) {
         this.name = name;
         this.nationality = null;
     }

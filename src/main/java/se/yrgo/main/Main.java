@@ -9,10 +9,10 @@ import se.yrgo.domain.Reader;
 import java.util.List;
 
 /*
-* Since this didn't get that long I left all the assignments in one class.
-* Therefor some variable names ended up a bit weird (e.g. bookyWooks, since books was taken).
-*
-* */
+ * Since this didn't get that long I left all the assignments in one class.
+ * Therefor some variable names ended up a bit weird (e.g. bookyWooks, since books was taken).
+ *
+ * */
 
 public class Main {
 
